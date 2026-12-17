@@ -1,0 +1,3 @@
+DROP DATABASE IF EXISTS ga_bibliotek;
+CREATE DATABASE IF NOT EXISTS ga_bibliotek;
+ALTER DATABASE ga_bibliotek CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
